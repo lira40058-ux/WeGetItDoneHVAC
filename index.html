@@ -32,7 +32,7 @@
 <section id="home">
   <h2>Reliable Heating & Cooling Solutions</h2>
   <p>Fast, honest, and professional HVAC services you can trust.</p>
-  <p><strong>Phone:</strong> (734) 555-1234</p>
+  <p><strong>Phone:</strong> <a href="tel:3057727854">305-772-7854</a></p>
   <p><strong>Serving:</strong> Ann Arbor & surrounding areas</p>
   <p><strong>Hours:</strong> Mon–Sat 8am–6pm</p>
 </section>
@@ -51,10 +51,11 @@
 
 <section id="contact">
   <h2>Contact Us</h2>
-  <form>
-    <input placeholder="Your Name" />
-    <input placeholder="Phone Number" />
-    <textarea placeholder="How can we help?"></textarea>
+  <p>Call us directly: <a href="tel:3057727854">305-772-7854</a></p>
+  <form onsubmit="window.location.href='tel:3057727854'; return false;">
+    <input placeholder="Your Name" required />
+    <input placeholder="Phone Number" required />
+    <textarea placeholder="How can we help?" required></textarea>
     <button type="submit">Send</button>
   </form>
 </section>
